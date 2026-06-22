@@ -2,7 +2,7 @@
 
 🎯 **Quality Assurance | Automação de Testes | Desenvolvimento Full-Stack**
 
-📍 Manaus/AM | 🌎 Brasil
+🌎 Brasil
 
 ---
 
@@ -57,6 +57,3 @@
 - Compartilhar conhecimento através de artigos e tutoriais
 
 **Obrigado pela visita!** 🚀
-<div>
-  <img align="left" alt="https://media.tenor.com/H-NXH7iOy_gAAAAC/gojo-satoru-jujutsu-kaisen.gif" src="https://media.tenor.com/H-NXH7iOy_gAAAAC/gojo-satoru-jujutsu-kaisen.gif" height="212" width="400" border="50">
-</div>
