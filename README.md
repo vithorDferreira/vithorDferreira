@@ -1,4 +1,4 @@
-# 👋 Olá, me chamo Vithor Pinto
+# 👋 Olá, me chamo Vithor
 
 🎯 **Quality Assurance | Automação de Testes | Desenvolvimento Full-Stack**
 
